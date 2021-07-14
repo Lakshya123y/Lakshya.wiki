@@ -1,0 +1,1 @@
+Lakshya is one among the major institutions in Kerala providing the best courses in CA CMA,INDIA, CMA USA,  ACCA and CS both offline and online. The tutors at lakshya are highly professional and give out their maximum. Visit our website lakshyaca.com for more details or call 9061277777[Lakshyaca .com](https://lakshyaca.com/)
